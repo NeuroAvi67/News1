@@ -2,6 +2,9 @@
 
 **ORBIT INTELLIGENCE** is a universal, browser-native news discovery and company intelligence terminal. All search parsing, multi-source news aggregation, RSS/Atom `DOMParser` ingestion, deduplication, event clustering, local trend discovery, SVG visualization, and `localStorage` personalization execute strictly in the browser with **no backend, no API keys, no authentication, and no paid external services**.
 
+- Repository: `https://github.com/NeuroAvi67/News1`
+- Live GitHub Pages URL: `https://neuroavi67.github.io/News1/`
+
 ## Architecture
 
 - `src/engine/searchEngine.ts` — Universal query parser supporting exact `"phrases"`, multiple keywords, `-exclusions`, relevance scoring, and dynamic search suggestions.
@@ -13,14 +16,11 @@
 - `src/storage/localStorage.ts` — Persistence for watchlists, bookmarks, search history, saved searches, custom RSS feeds, polling preferences, and cached articles.
 - `src/components/` — Modular terminal UI views and declarative SVG coverage charts.
 
-## GitHub Pages Deployment (Static Hosting)
+## GitHub Pages Deployment (`NeuroAvi67/News1`)
 
-`vite.config.ts` is configured with `base: './'` so all generated static bundle paths are relative and deploy cleanly to any GitHub Pages subpath or root domain:
+This repository includes an automated GitHub Actions deployment workflow (`.github/workflows/deploy.yml`) and uses relative asset paths (`base: './'` in `vite.config.ts`).
 
-1. Build the static bundle:
-   ```bash
-   npm install
-   npm run build
-   ```
-2. Publish the generated `dist/` directory to GitHub Pages (via `gh-pages` branch or GitHub Actions `actions/deploy-pages`).
-3. No server process, environment variables, or API secrets are required.
+1. Push the repository to `https://github.com/NeuroAvi67/News1` (branch `main`).
+2. In GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. The workflow builds `dist/` and deploys directly to `https://neuroavi67.github.io/News1/`.
+4. No server process, environment variables, or API secrets are required.

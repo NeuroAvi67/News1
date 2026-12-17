@@ -1,7 +1,12 @@
 {
-  "name": "react-example",
+  "name": "orbit-intelligence",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "homepage": "https://neuroavi67.github.io/News1/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeuroAvi67/News1.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
